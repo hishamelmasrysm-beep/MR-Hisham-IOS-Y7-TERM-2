@@ -1,0 +1,12 @@
+{
+  "appId": "com.smartschool.year7math.term2",
+  "appName": "Year 7 Math T2",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#0f172a",
+    "allowsLinkPreview": false,
+    "scrollEnabled": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "year7-term2-math-ios",
+  "version": "1.0.0",
+  "description": "Year 7 Term 2 Mathematics Master Platform \u2014 iOS App (Smart School)",
+  "private": true,
+  "scripts": {
+    "ios:add": "npx cap add ios",
+    "ios:sync": "npx cap sync ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/ios": "^6.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}
