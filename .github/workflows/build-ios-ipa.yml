@@ -23,16 +23,21 @@ jobs:
           npx cap add ios
           npx cap sync ios
 
+      - name: Install CocoaPods Dependencies
+        working-directory: ios/App
+        run: pod install
+
       - name: Set App Store 1024x1024 iOS App Icon
         run: |
           cp www/icon-1024.png ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png
 
       - name: Build Unsigned iOS App (.app) with Xcode
         run: |
-          xcodebuild -project ios/App/App.xcodeproj \
+          xcodebuild -workspace ios/App/App.xcworkspace \
             -scheme App \
             -configuration Release \
             -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO \
             CODE_SIGNING_REQUIRED=NO \
